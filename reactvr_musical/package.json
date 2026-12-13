@@ -27,5 +27,8 @@
   },
   "jest": {
     "preset": "react-vr"
+  },
+  "resolutions": {
+    "cross-spawn": "7.1.2"
   }
 }
